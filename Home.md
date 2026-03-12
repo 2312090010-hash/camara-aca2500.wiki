@@ -1,0 +1,2 @@
+Welcome to the camara-aca2500 wiki!
+el propósito de este proyecto es integrar la camara aca2500 - 100gm de basler a python y poder utilizarla como control de calidad detectando defectos y anomalías a piezas o algun material que se desea controlar.
